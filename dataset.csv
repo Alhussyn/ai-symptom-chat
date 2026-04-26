@@ -1,0 +1,40 @@
+symptoms,disease
+fever cough fatigue body_pain,Influenza
+fever headache fatigue chills,Influenza
+fever sore_throat fatigue,Influenza
+fever headache body_pain chills,Influenza
+fever dry_cough fatigue loss_of_smell,COVID-19
+fever cough loss_of_smell loss_of_taste,COVID-19
+fever shortness_of_breath fatigue,COVID-19
+fever cough chest_pain fatigue,COVID-19
+headache nausea light_sensitivity vomiting,Migraine
+headache dizziness light_sensitivity,Migraine
+severe_headache nausea vomiting,Migraine
+headache throbbing_pain sensitivity_to_sound,Migraine
+runny_nose sneezing congestion sore_throat,Common Cold
+runny_nose sneezing mild_fever congestion,Common Cold
+sneezing congestion mild_headache,Common Cold
+sore_throat fever difficulty_swallowing swollen_glands,Strep Throat
+sore_throat fever painful_swallowing,Strep Throat
+sore_throat swollen_tonsils fever,Strep Throat
+nausea vomiting diarrhea stomach_pain,Food Poisoning
+vomiting diarrhea cramps fever,Food Poisoning
+nausea vomiting stomach_cramps,Food Poisoning
+stomach_pain bloating indigestion nausea,Gastritis
+stomach_pain heartburn bloating,Gastritis
+nausea upper_stomach_pain loss_of_appetite,Gastritis
+burning_urination frequent_urination fever lower_abdominal_pain,Urinary Tract Infection
+burning_urination frequent_urination urgency,Urinary Tract Infection
+painful_urination fever pelvic_pain,Urinary Tract Infection
+chest_pain shortness_of_breath dizziness,Heart Disease
+chest_tightness shortness_of_breath fatigue,Heart Disease
+chest_pain arm_pain sweating,Heart Disease
+itching rash sneezing watery_eyes,Allergy
+rash hives itching,Allergy
+sneezing watery_eyes itching runny_nose,Allergy
+joint_pain swelling stiffness fatigue,Arthritis
+joint_pain morning_stiffness swelling,Arthritis
+back_pain stiffness joint_swelling,Arthritis
+excessive_thirst frequent_urination fatigue blurred_vision,Diabetes
+frequent_urination excessive_thirst weight_loss,Diabetes
+fatigue blurred_vision slow_healing excessive_hunger,Diabetes
